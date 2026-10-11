@@ -1,0 +1,14 @@
+[package]
+name = "clarify-gate"
+version = "0.1.0"
+edition = "2021"
+description = "Clarifying-question gate for long autonomous lanes (WO-CLARIFY, Karpathy deep-research pattern)"
+license = "MIT"
+
+[[bin]]
+name = "clarify-gate"
+path = "src/main.rs"
+
+[lib]
+name = "clarify_gate"
+path = "src/lib.rs"
